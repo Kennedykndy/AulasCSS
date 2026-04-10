@@ -1,0 +1,31 @@
+html {
+  font-family: "Noto Sans", sans-serif;
+}
+
+body {
+  background-color: #282828;
+}
+
+h1 {
+  color: skyblue;
+}
+
+h2 {
+  color: #e3e935;
+}
+
+h3 {
+  color: rgb(50, 100, 25);
+}
+
+h4 {
+  color: rgba(0, 0, 255, 1);
+}
+
+.oi {
+  color: coral;
+}
+
+.io {
+  color: crimson;
+}
